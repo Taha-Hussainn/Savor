@@ -33,7 +33,7 @@ function getSupabase() {
 
 // ── Connection status helper ────────────────────────────────────
 function isSupabaseEnabled() {
-  return USE_SUPABASE && SUPABASE_URL !== "https://YOUR_PROJECT_ID.supabase.co";
+  return USE_SUPABASE && SUPABASE_URL !== "https://bzgnanjlaiflrtgivysp.supabase.co";
 }
 
 // ── Safety shim: ensure functions exist even before supabase.js loads ──
@@ -41,7 +41,7 @@ function isSupabaseEnabled() {
 if (typeof isSupabaseEnabled === 'undefined') {
   window.isSupabaseEnabled = function() {
     return typeof USE_SUPABASE !== 'undefined' && USE_SUPABASE &&
-           typeof SUPABASE_URL !== 'undefined' && SUPABASE_URL !== "https://YOUR_PROJECT_ID.supabase.co";
+           typeof SUPABASE_URL !== 'undefined' && SUPABASE_URL !== "https://bzgnanjlaiflrtgivysp.supabase.co";
   };
 }
 if (typeof getSupabase === 'undefined') {
